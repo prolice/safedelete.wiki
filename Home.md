@@ -2,26 +2,6 @@
 <html>
 <head>
   <title>SecureFileDelete User Manual</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 20px;
-    }
-
-    h1 {
-      text-align: center;
-    }
-
-    h2 {
-      margin-top: 20px;
-    }
-
-    pre {
-      background-color: #f5f5f5;
-      padding: 10px;
-      overflow-x: auto;
-    }
-  </style>
 </head>
 <body>
   <h1>SecureFileDelete User Manual</h1>
