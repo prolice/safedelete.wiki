@@ -1,60 +1,69 @@
-<!DOCTYPE html>
-<html>
-<body>
-  <h1>SecureFileDelete User Manual</h1>
+# Secure File Deletion Documentation
 
-  <h2>Introduction</h2>
-  <p>SecureFileDelete is a command-line tool that securely deletes files from a specified folder while ensuring that the deleted files cannot be easily recovered. This tool overwrites the file content with multiple iterations of random data, null values, zero values, alternating patterns, and encrypted random data using various steps and algorithms.</p>
+## Introduction
 
-  <h2>System Requirements</h2>
-  <p>To use the SecureFileDelete tool, make sure your system meets the following requirements:</p>
-  <ul>
-    <li>Operating System: Windows</li>
-    <li>.NET Framework: Version 4.7 or above</li>
-  </ul>
+The Secure File Deletion program is a command-line tool that securely deletes files matching specified criteria. It overwrites the file content multiple times using various algorithms to ensure that the data cannot be recovered.
 
-  <h2>Installation</h2>
-  <p>The SecureFileDelete tool does not require any installation process. You can directly use the provided C# code to compile and run the tool.</p>
+## Usage
 
-  <h2>Usage</h2>
-  <p>To use the SecureFileDelete tool, follow the instructions below:</p>
-  <ol>
-    <li>Open the command prompt or terminal on your system.</li>
-    <li>Navigate to the directory where the SecureFileDelete C# code file is located.</li>
-    <li>Compile the code using the C# compiler. Run the following command:</li>
-  </ol>
-  <pre>csc SecureFileDelete.cs</pre>
-  <p>This will generate an executable file named <code>SecureFileDelete.exe</code>.</p>
-  <ol start="4">
-    <li>Run the SecureFileDelete tool by executing the following command:</li>
-  </ol>
-  <pre>SecureFileDelete.exe --folder &lt;folder_path&gt; [--time_limit &lt;minutes&gt;] [--pattern &lt;file_pattern&gt;] [--exclude_files &lt;file1,file2,...&gt;]</pre>
+To use the Secure File Deletion program, follow the steps below:
 
-  <h2>Command-line Parameters</h2>
-  <p>The SecureFileDelete tool accepts the following command-line parameters:</p>
-  <ul>
-    <li><code>--folder</code>: Specifies the path of the folder from which files will be deleted. This parameter is required.</li>
-    <li><code>--time_limit</code>: Specifies the time limit (in minutes) that defines the maximum age of files to be deleted. Only files created within the specified time limit will be deleted. This parameter is optional.</li>
-    <li><code>--pattern</code>: Specifies the file name pattern to match. Only files with names containing the specified pattern will be deleted. This parameter is optional.</li>
-    <li><code>--exclude_files</code>: Specifies a comma-separated list of files to exclude from deletion. These files will be ignored during the secure file deletion process. This parameter is optional.</li>
-  </ul>
+1. Clone or download the program source code from the [Secure File Deletion GitHub repository](https://github.com/your-username/secure-file-deletion).
+2. Compile the source code using a C# compiler.
+3. Open a command prompt or terminal and navigate to the folder containing the compiled executable.
+4. Execute the program with the desired parameters.
 
-  <h2>Examples</h2>
-  <p>Here are some examples demonstrating the usage of the SecureFileDelete tool:</p>
-  <pre>SecureFileDelete.exe --folder C:\Data --time_limit 60 --pattern *.txt --exclude_files file1.txt,file2.txt</pre>
+The general command syntax is as follows:
+SecureFileDeletion.exe [-folder <folder>] [-timeLimit <timeLimit>] [-pattern <pattern>] [-excludeFiles <excludeFiles>]
 
-  <h2>Important Notes</h2>
-  <ul>
-    <li>Ensure that you have appropriate permissions to delete files from the specified folder.</li>
-    <li>Use the tool responsibly and exercise caution when permanently deleting files. Once files are securely deleted, they cannot be recovered.</li>
-  </ul>
+### Parameters
 
-  <h2>Support</h2>
-  <p>If you need further assistance or have any questions, please contact the developer or refer to the documentation provided.</p>
+The following parameters are available:
 
-  <h2>License</h2>
-<p>This tool is provided under the terms of an open-source license. Please refer to the license file or documentation for more information about the specific license terms.</p>
+- `-folder <folder>`: Specifies the folder path where the files will be searched for. If not specified, the current working directory will be used.
+- `-timeLimit <timeLimit>`: Specifies a time limit in minutes. Only files created within the specified time limit will be considered for deletion.
+- `-pattern <pattern>`: Specifies a pattern to match in the file names. Only files with names containing the specified pattern will be considered for deletion.
+- `-excludeFiles <excludeFiles>`: Specifies a comma-separated list of file names to exclude from deletion.
 
-</body>
-</html>
+### Examples
+
+Here are a few examples to demonstrate the usage of the Secure File Deletion program:
+
+- Delete all files in the current working directory:
+SecureFileDeletion.exe
+
+- Delete files in a specific folder:
+SecureFileDeletion.exe -folder "C:\Documents"
+
+- Delete files created within the last 30 minutes:
+SecureFileDeletion.exe -timeLimit 30
+
+- Delete files with names containing "report" and "backup" (case-insensitive):
+SecureFileDeletion.exe -pattern "report,backup"
+
+- Delete files while excluding specific files from deletion:
+SecureFileDeletion.exe -excludeFiles "important.txt,backup.zip"
+
+## Security Measures
+
+The Secure File Deletion program employs the following security measures to ensure the files are securely deleted:
+
+1. **Multiple Overwrite Steps**: The program performs seven iterations of secure deletion steps to overwrite the file content.
+2. **Random Data Overwrite**: The file content is overwritten with random data to eliminate any trace of the original content.
+3. **Null Values Overwrite**: The file content is overwritten with null values to make recovery impossible.
+4. **Zero Values Overwrite**: The file content is overwritten with zero values to prevent data reconstruction.
+5. **Alternating Pattern Overwrite**: The file content is overwritten with an alternating pattern of 0xFF and 0x00 to obscure the original data.
+6. **Encrypted Random Data Overwrite**: The file content is overwritten with random data encrypted using an encryption algorithm.
+
+## Notes
+
+- The program is provided as-is without any warranty. Use it at your own risk.
+- Ensure that you have appropriate permissions to delete files in the specified folders.
+- Take caution when specifying parameters to avoid unintended file deletions.
+
+## Conclusion
+
+The Secure File Deletion program provides a secure method to permanently delete files, ensuring that the data cannot be recovered. By following the usage instructions and understanding the security measures, you can confidently use the program to securely delete sensitive files.
+
+For more information and the latest updates, please refer to the [Secure File Deletion GitHub repository](https://github.com/your-username/secure-file-deletion).
 
