@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-  <title>SecureFileDelete User Manual</title>
-</head>
 <body>
   <h1>SecureFileDelete User Manual</h1>
 
