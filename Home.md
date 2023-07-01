@@ -8,7 +8,7 @@ The Secure File Deletion program is a command-line tool that securely deletes fi
 
 To use the Secure File Deletion program, follow the steps below:
 
-1. Clone or download the program source code from the [Secure File Deletion GitHub repository](https://github.com/your-username/secure-file-deletion).
+1. Clone or download the program source code from the [Secure File Deletion GitHub repository](https://github.com/prolice/safedelete).
 2. Compile the source code using a C# compiler.
 3. Open a command prompt or terminal and navigate to the folder containing the compiled executable.
 4. Execute the program with the desired parameters.
