@@ -65,5 +65,5 @@ The Secure File Deletion program employs the following security measures to ensu
 
 The Secure File Deletion program provides a secure method to permanently delete files, ensuring that the data cannot be recovered. By following the usage instructions and understanding the security measures, you can confidently use the program to securely delete sensitive files.
 
-For more information and the latest updates, please refer to the [Secure File Deletion GitHub repository](https://github.com/your-username/secure-file-deletion).
+For more information and the latest updates, please refer to the [Secure File Deletion GitHub repository](https://github.com/prolice/safedelete).
 
