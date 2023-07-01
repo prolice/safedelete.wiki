@@ -76,7 +76,8 @@
   <p>If you need further assistance or have any questions, please contact the developer or refer to the documentation provided.</p>
 
   <h2>License</h2>
-  <p>This tool is provided under the [insert license name]. Please refer to the license file for more information.</p>
+<p>This tool is provided under the terms of an open-source license. Please refer to the license file or documentation for more information about the specific license terms.</p>
+
 </body>
 </html>
 
